@@ -1,0 +1,28 @@
+.works-container {
+  padding: 20px;
+}
+
+.works-grid {
+  display: grid;
+  /* 最小300px幅で自動的に列を増減させる（レスポンシブ対応） */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+/* カードのスタイル */
+.work-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.work-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* 画像の比率を崩さずトリミング */
+}
+
+.work-content {
+  padding: 15px;
+}

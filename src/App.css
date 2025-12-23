@@ -1,0 +1,78 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* スクロールバーによるガタつき防止 */
+html {
+  overflow-y: scroll;
+}
+
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  background-color: #f9fafb; /* 薄いグレー背景で統一 */
+  color: #1f2937;
+}
+
+/* --- 画像調整用のCSS --- */
+
+/* 画像を囲む枠（高さを固定する） */
+.card-image-container {
+  width: 100%;
+  height: 200px; /* ★ここの数値を変えれば高さを調整できます */
+  overflow: hidden; /* はみ出した部分を隠す */
+  background-color: #e5e7eb; /* 画像がない時のグレー背景 */
+}
+
+/* 画像本体（枠に合わせてトリミング） */
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* ★重要：比率を維持して枠を埋める */
+  object-position: center; /* 真ん中を表示 */
+  transition: transform 0.5s ease; /* ホバー時の動きを滑らかに */
+}
+
+/* ホバー時に少しズームする演出（お好みで） */
+.card-image-container:hover .card-image {
+  transform: scale(1.05);
+}
